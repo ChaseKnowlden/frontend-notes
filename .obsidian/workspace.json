@@ -118,7 +118,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Welcome.md",
+                "file": "01 - Front End Developer Roadmap/Course Overview.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -137,7 +137,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Welcome.md",
+                "file": "01 - Front End Developer Roadmap/Course Overview.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -180,7 +180,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Welcome.md",
+                "file": "01 - Front End Developer Roadmap/Course Overview.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""

@@ -2,7 +2,7 @@
 course: Front End Developer Roadmap
 instructor: freeCodeCamp
 video_url: https://www.youtube.com/watch?v=9He4UBLyk8Y&list=PLWKjhJtqVAbmMuZ3saqRIBimAKIMYkt0E&index=1
-duration: 00:12:09
+duration: '"00:12:09"'
 status: In Progress
 started: 2026-12-23
 completed:
