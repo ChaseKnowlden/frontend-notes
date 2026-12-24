@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "01 - Front End Developer Roadmap/Course Overview.md",
+                "file": "02 - HTML Tutorial/HTML Tutorial - Website Crash Course for Beginners.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Course Overview"
+              "title": "HTML Tutorial - Website Crash Course for Beginners"
             }
           }
         ]
@@ -118,7 +118,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "01 - Front End Developer Roadmap/Course Overview.md",
+                "file": "02 - HTML Tutorial/HTML Tutorial - Website Crash Course for Beginners.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -137,7 +137,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "01 - Front End Developer Roadmap/Course Overview.md",
+                "file": "02 - HTML Tutorial/HTML Tutorial - Website Crash Course for Beginners.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -180,7 +180,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "01 - Front End Developer Roadmap/Course Overview.md",
+                "file": "02 - HTML Tutorial/HTML Tutorial - Website Crash Course for Beginners.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -208,14 +208,16 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "eb68c395faf141ea",
+  "active": "9198ebecfd39d483",
   "lastOpenFiles": [
-    "01 - Front End Developer Roadmap/Course Overview.md",
-    "27 - Templates/Course Overview.md",
+    "01 - Front End Developer Roadmap/Front End Developer Roadmap.md",
+    "02 - HTML Tutorial/HTML Tutorial - Website Crash Course for Beginners.md",
+    "23 - Templates/Template.md",
+    "02 - HTML Tutorial",
     "01 - Front End Developer Roadmap/Untitled.md",
     "01 - Front End Developer Roadmap",
     "Untitled.md",
-    "27 - Templates",
+    "23 - Templates",
     "Welcome.md"
   ]
 }
